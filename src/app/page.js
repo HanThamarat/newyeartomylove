@@ -165,7 +165,7 @@ export default function NewYearSite() {
           <Sparkles className="w-20 h-20 text-yellow-300 mx-auto mb-6 animate-pulse" />
           
           <h1 className="text-6xl md:text-8xl font-bold text-white mb-6 animate-bounce">
-            🎉 2025 🎉
+            🎉 2026 🎉
           </h1>
           
           <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 mb-6">
